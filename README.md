@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install mitmproxy from PyPI
-        uses: install-pinned/mitmproxy@2fdbaae236735d8980401d59e6b70227d6fb410d  # 12.3.1
+        uses: install-pinned/mitmproxy@31c5bd42175e57c5803478ce321c0912ef23950d  # 12.3.1
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
